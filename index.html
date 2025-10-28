@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IMG-TASK</title>
+    <link rel="icon" type="image/x-icon" href="./images/cartoon.jpg">
+    <link rel="icon" type="image/x-icon" href="./assets/image/cartoon.jpg">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+        }
+        .head {
+            color: green;
+            text-align: center;
+            margin-top: 20px;
+        }
+        .main {
+            height: 700px;
+            width: 1510px;
+            background-color: black;
+            background-image: url('./assets/images/cartoon.jpg');
+            margin-top: 20px;
+        }
+        nav {
+            background-color: #10100f;
+            padding: 10px 20px;
+            position: relative;
+        }
+        .nav-logo {
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            transition: 0.3s;
+        }
+        .nav-links li {
+            margin-left: 20px;
+        }
+        .nav-links a:hover {
+            color: rgb(8, 16, 248);
+        }
+        #menu-toggle {
+            display: none;
+        }
+        .menu-icon {
+            display: none;
+            font-size: 26px;
+            color: white;
+            cursor: pointer;
+        }
+        @media (max-width: 768px) {
+            .nav-links {
+                flex-direction: column;
+                background-color: #0e0e0e;
+                position: absolute;
+                top: 60px;
+                left: 0;
+                right: 0;
+                display: none;
+            }
+            .nav-links li {
+                text-align: center;
+                margin: 15px 0;
+            }
+            #menu-toggle:checked+.menu-icon+.nav-links {
+                display: flex;
+            }
+            .menu-icon {
+                display: block;
+            }
+            .resp-links {
+                background-color: rgb(10, 10, 10);
+                color: rgb(226, 21, 21);
+            }
+            .resp-head h1{
+                margin-top: 10px;
+                margin-bottom: 10px;
+                padding-left: 700px;
+                font-size: 25px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class=" head resp-head">
+        <h1>NAVIGATION MENU</h1>
+    </div>
+    <div class="main resp-head">
+        <nav>
+            <div class="nav-container">
+                <div class="nav-logo">Logo</div>
+                <input type="checkbox" id="menu-toggle" />
+                <label for="menu-toggle" class="menu-icon">&#9776;</label>
+                <ul class="nav-links resp-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Portfolio</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>      
+        </nav>
+        <h2 style="font-family:Georgia, 'Times New Roman', Times, serif;text-align: center;margin-top: 10px;">Hello</h2>
+    </div>
+</body>
+</html>
